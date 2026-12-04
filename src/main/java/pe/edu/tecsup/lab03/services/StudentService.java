@@ -40,4 +40,8 @@ public class StudentService {
     public int count() {
         return repository.findAll().size();
     }
+
+    public List<StudentEntity> findByEmail(String email) {
+        return repository.findByEmail(email);
+    }
 }

@@ -43,4 +43,10 @@ public class StudentRepository {
     public boolean deleteById(Long id) {
         return students.removeIf(student -> student.getId().equals(id));
     }
+
+    public List<StudentEntity> findByEmail(String email) {
+        return students.stream()
+                .filter(student -> student.getEmail().equalsIgnoreCase(email))
+                .toList();
+    }
 }

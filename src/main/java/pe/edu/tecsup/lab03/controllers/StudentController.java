@@ -37,4 +37,8 @@ public class StudentController {
     public int count() {
         return service.count();
     }
+
+    public List<StudentEntity> findByEmail(String email) {
+        return service.findByEmail(email);
+    }
 }
