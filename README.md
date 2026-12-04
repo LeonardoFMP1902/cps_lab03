@@ -11,3 +11,4 @@ Proyecto Maven con el flujo de trabajo Git solicitado:
 - Branch `sprint-2` para el ejercicio adicional.
 - Merges de los branches hacia `main`.
 - Tags `v1.0.0` y `v1.1.0`.
+Sprint 1: clases del dominio Student y busqueda por id.
