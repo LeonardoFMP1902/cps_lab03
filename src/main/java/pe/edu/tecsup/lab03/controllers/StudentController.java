@@ -25,4 +25,8 @@ public class StudentController {
     public boolean delete(Long id) {
         return service.delete(id);
     }
+
+    public int count() {
+        return service.count();
+    }
 }

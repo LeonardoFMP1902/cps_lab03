@@ -28,4 +28,8 @@ public class StudentService {
     public boolean delete(Long id) {
         return repository.deleteById(id);
     }
+
+    public int count() {
+        return repository.findAll().size();
+    }
 }
