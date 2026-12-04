@@ -11,6 +11,10 @@ public class Application {
         controller.register(new StudentEntity(1L, "Leonardo Monserrate", "leonardo.monserrate@tecsup.edu.pe"));
         controller.register(new StudentEntity(2L, "Companero de Laboratorio", "colaborador.lab03@tecsup.edu.pe"));
 
+        System.out.println("Listado de estudiantes:");
         controller.listAll().forEach(System.out::println);
+
+        System.out.println("Busqueda por id:");
+        controller.findById(1L).ifPresent(System.out::println);
     }
 }

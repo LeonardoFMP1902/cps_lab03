@@ -4,6 +4,7 @@ import pe.edu.tecsup.lab03.entities.StudentEntity;
 import pe.edu.tecsup.lab03.services.StudentService;
 
 import java.util.List;
+import java.util.Optional;
 
 public class StudentController {
 
@@ -15,5 +16,13 @@ public class StudentController {
 
     public List<StudentEntity> listAll() {
         return service.listAll();
+    }
+
+    public Optional<StudentEntity> findById(Long id) {
+        return service.findById(id);
+    }
+
+    public boolean delete(Long id) {
+        return service.delete(id);
     }
 }
