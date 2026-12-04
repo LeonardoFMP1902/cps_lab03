@@ -22,6 +22,14 @@ public class StudentController {
         return service.findById(id);
     }
 
+    public List<StudentEntity> findByName(String name) {
+        return service.findByName(name);
+    }
+
+    public StudentEntity update(StudentEntity student) {
+        return service.update(student);
+    }
+
     public boolean delete(Long id) {
         return service.delete(id);
     }

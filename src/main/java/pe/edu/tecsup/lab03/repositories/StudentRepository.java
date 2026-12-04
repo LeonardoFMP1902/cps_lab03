@@ -25,6 +25,21 @@ public class StudentRepository {
                 .findFirst();
     }
 
+    public List<StudentEntity> findByName(String name) {
+        return students.stream()
+                .filter(student -> student.getName().toLowerCase().contains(name.toLowerCase()))
+                .toList();
+    }
+
+    public StudentEntity update(StudentEntity student) {
+        Optional<StudentEntity> found = findById(student.getId());
+        found.ifPresent(current -> {
+            current.setName(student.getName());
+            current.setEmail(student.getEmail());
+        });
+        return found.orElse(null);
+    }
+
     public boolean deleteById(Long id) {
         return students.removeIf(student -> student.getId().equals(id));
     }
