@@ -24,7 +24,6 @@ public class Application {
         controller.update(updated);
         System.out.println("Estudiante actualizado:");
         controller.findById(2L).ifPresent(System.out::println);
-    }
 
         System.out.println("Busqueda por correo:");
         controller.findByEmail("leonardo.monserrate@tecsup.edu.pe").forEach(System.out::println);
