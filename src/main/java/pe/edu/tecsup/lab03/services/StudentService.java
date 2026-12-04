@@ -25,11 +25,23 @@ public class StudentService {
         return repository.findById(id);
     }
 
+    public List<StudentEntity> findByName(String name) {
+        return repository.findByName(name);
+    }
+
+    public StudentEntity update(StudentEntity student) {
+        return repository.update(student);
+    }
+
     public boolean delete(Long id) {
         return repository.deleteById(id);
     }
 
     public int count() {
         return repository.findAll().size();
+    }
+
+    public List<StudentEntity> findByEmail(String email) {
+        return repository.findByEmail(email);
     }
 }

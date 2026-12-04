@@ -16,5 +16,17 @@ public class Application {
 
         System.out.println("Busqueda por id:");
         controller.findById(1L).ifPresent(System.out::println);
+
+        System.out.println("Busqueda por nombre:");
+        controller.findByName("Leonardo").forEach(System.out::println);
+
+        StudentEntity updated = new StudentEntity(2L, "Companero Actualizado", "colaborador.lab03@tecsup.edu.pe");
+        controller.update(updated);
+        System.out.println("Estudiante actualizado:");
+        controller.findById(2L).ifPresent(System.out::println);
+    }
+
+        System.out.println("Busqueda por correo:");
+        controller.findByEmail("leonardo.monserrate@tecsup.edu.pe").forEach(System.out::println);
     }
 }
